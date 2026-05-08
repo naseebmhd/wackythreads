@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="WackyThreads — Premium streetwear for the bold. Shop oversized tees, gym wear and more.">
+  <title>WackyThreads — Streetwear for the Bold</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav aria-label="Main navigation">
+  <a href="index.html"><img src="images/logo.png" alt="WackyThreads Logo"></a>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="#products">Shop</a></li>
+    <li><a href="cart.html">Cart <span id="cart-count">0</span></a></li>
+    <li><a href="about.html">About</a></li>
+  </ul>
+  <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<section class="hero" aria-label="Hero">
+  <div class="hero-content">
+    <h1 class="hero-title">WACKY<br>THREADS</h1>
+    <p>Streetwear for the bold.</p>
+    <div class="hero-actions">
+      <button onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">Shop Now</button>
+      <a href="about.html"><button class="btn-outline">Our Story</button></a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <span>↓</span>
+    <small>Scroll</small>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust" aria-label="Trust signals">
+  <div class="trust-inner">
+    <span>Free Shipping</span>
+    <span>Easy Returns</span>
+    <span>Premium Quality</span>
+    <span>WhatsApp Orders</span>
+  </div>
+</div>
+
+<!-- COLLECTIONS -->
+<section class="collections">
+  <span class="section-label">Browse by Category</span>
+  <h2>Collections</h2>
+  <div class="collection-grid">
+    <div class="collection-card">
+      <a href="oversized.html">
+        <img src="images/tshirt1.png" alt="Oversized Collection" loading="lazy">
+        <h3>Oversized</h3>
+        <span class="card-arrow">→</span>
+      </a>
+    </div>
+    <div class="collection-card">
+      <a href="gym.html">
+        <img src="images/tshirt2.png" alt="Gym Wear Collection" loading="lazy">
+        <h3>Gym Wear</h3>
+        <span class="card-arrow">→</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- BANNER -->
+<section class="banner" aria-label="Announcement">
+  <h2>🔥 NEW DROP COMING SOON</h2>
+</section>
+
+<!-- FEATURED PRODUCTS -->
+<section class="featured" id="products" aria-label="Featured products">
+  <span class="section-label">Hand-picked for you</span>
+  <h2>Featured</h2>
+  <div class="featured-grid">
+
+    <div class="product">
+      <a href="product.html?name=Oversized%20Tee&price=999&img=images%2Ftshirt1.png">
+        <div class="image-container">
+          <img src="images/tshirt1.png" class="img-front" alt="Oversized Tee" loading="lazy">
+          <img src="images/tshirt1back.png" class="img-back" alt="Oversized Tee back" loading="lazy">
+        </div>
+        <h3>Oversized Tee</h3>
+        <p>₹999</p>
+      </a>
+      <button class="quick-add" onclick="event.stopPropagation(); orderOnWhatsApp('Oversized Tee', 999)">Order</button>
+    </div>
+
+    <div class="product">
+      <a href="product.html?name=Gym%20Fit%20Tee&price=799&img=images%2Ftshirt2.png">
+        <div class="image-container">
+          <img src="images/tshirt2.png" class="img-front" alt="Gym Fit Tee" loading="lazy">
+          <img src="images/tshirt2back.png" class="img-back" alt="Gym Fit Tee back" loading="lazy">
+        </div>
+        <h3>Gym Fit Tee</h3>
+        <p>₹799</p>
+      </a>
+      <button class="quick-add" onclick="event.stopPropagation(); orderOnWhatsApp('Gym Fit Tee', 799)">Order</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT SNIPPET -->
+<section class="about-brand">
+  <span class="section-label">Who we are</span>
+  <h2>About WackyThreads</h2>
+  <p>Built for those who stand out. Premium streetwear designed for comfort, confidence, and everyday hustle.</p>
+  <br>
+  <a href="about.html"><button class="btn-outline" style="margin-top:8px;">Read More</button></a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 WackyThreads &nbsp;·&nbsp;
+    <a href="https://www.instagram.com/wackythreads.co/" target="_blank" rel="noopener">Instagram</a> &nbsp;·&nbsp;
+    <a href="https://wa.me/919074321767" target="_blank" rel="noopener">WhatsApp</a>
+  </p>
+</footer>
+
+<div id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
