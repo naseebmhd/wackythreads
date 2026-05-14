@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="WackyThreads — Premium streetwear for the bold. Shop oversized tees, gym wear and more.">
   <title>WackyThreads — Streetwear for the Bold</title>
+  <link rel="icon" href="images/logo.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -14,7 +15,7 @@
 
 <!-- NAVBAR -->
 <nav aria-label="Main navigation">
-  <a href="index.html"><img src="images/logo.png" alt="WackyThreads Logo"></a>
+  <a href="index.html"><img src="images/logo.png" alt="WackyThreads"></a>
   <ul>
     <li><a href="index.html">Home</a></li>
     <li><a href="#products">Shop</a></li>
@@ -27,7 +28,7 @@
 </nav>
 
 <!-- HERO -->
-<section class="hero" aria-label="Hero">
+<section class="hero">
   <div class="hero-content">
     <h1 class="hero-title">WACKY<br>THREADS</h1>
     <p>Streetwear for the bold.</p>
@@ -36,19 +37,22 @@
       <a href="about.html"><button class="btn-outline">Our Story</button></a>
     </div>
   </div>
-  <div class="hero-scroll">
-    <span>↓</span>
-    <small>Scroll</small>
-  </div>
+  <div class="hero-scroll"><span>↓</span><small>Scroll</small></div>
 </section>
 
-<!-- TRUST BAR -->
-<div class="trust" aria-label="Trust signals">
+<!-- TRUST BAR (doubled for marquee) -->
+<div class="trust">
   <div class="trust-inner">
     <span>Free Shipping</span>
     <span>Easy Returns</span>
     <span>Premium Quality</span>
     <span>WhatsApp Orders</span>
+    <span>Ships in 3–5 Days</span>
+    <span>Free Shipping</span>
+    <span>Easy Returns</span>
+    <span>Premium Quality</span>
+    <span>WhatsApp Orders</span>
+    <span>Ships in 3–5 Days</span>
   </div>
 </div>
 
@@ -75,38 +79,102 @@
 </section>
 
 <!-- BANNER -->
-<section class="banner" aria-label="Announcement">
+<section class="banner">
   <h2>🔥 NEW DROP COMING SOON</h2>
 </section>
 
 <!-- FEATURED PRODUCTS -->
-<section class="featured" id="products" aria-label="Featured products">
+<section class="featured" id="products">
   <span class="section-label">Hand-picked for you</span>
   <h2>Featured</h2>
   <div class="featured-grid">
 
     <div class="product">
-      <a href="product.html?name=Oversized%20Tee&price=999&img=images%2Ftshirt1.png">
+      <span class="stock-badge">Only 3 left!</span>
+      <a href="product.html?name=Oversized%20Tee&price=999&img=images%2Ftshirt1.png&back=images%2Ftshirt1back.png">
         <div class="image-container">
           <img src="images/tshirt1.png" class="img-front" alt="Oversized Tee" loading="lazy">
           <img src="images/tshirt1back.png" class="img-back" alt="Oversized Tee back" loading="lazy">
         </div>
         <h3>Oversized Tee</h3>
-        <p>₹999</p>
+        <p class="price">₹999</p>
       </a>
-      <button class="quick-add" onclick="event.stopPropagation(); orderOnWhatsApp('Oversized Tee', 999)">Order</button>
+      <button class="quick-add" onclick="event.stopPropagation(); orderOnWhatsApp('Oversized Tee',999)">Order</button>
     </div>
 
     <div class="product">
-      <a href="product.html?name=Gym%20Fit%20Tee&price=799&img=images%2Ftshirt2.png">
+      <span class="stock-badge">Only 2 left!</span>
+      <a href="product.html?name=Gym%20Fit%20Tee&price=799&img=images%2Ftshirt2.png&back=images%2Ftshirt2back.png">
         <div class="image-container">
           <img src="images/tshirt2.png" class="img-front" alt="Gym Fit Tee" loading="lazy">
           <img src="images/tshirt2back.png" class="img-back" alt="Gym Fit Tee back" loading="lazy">
         </div>
         <h3>Gym Fit Tee</h3>
-        <p>₹799</p>
+        <p class="price">₹799</p>
       </a>
-      <button class="quick-add" onclick="event.stopPropagation(); orderOnWhatsApp('Gym Fit Tee', 799)">Order</button>
+      <button class="quick-add" onclick="event.stopPropagation(); orderOnWhatsApp('Gym Fit Tee',799)">Order</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews">
+  <span class="section-label">What customers say</span>
+  <h2>Reviews</h2>
+  <p>Real people. Real fits.</p>
+  <div class="reviews-grid">
+
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">"Quality is insane for the price. The oversized fit is exactly what I wanted — chunky, clean, and comfortable all day."</p>
+      <div class="review-author">
+        <div class="review-avatar">A</div>
+        <div>
+          <div class="review-name">Arjun M.</div>
+          <div class="review-location">Mumbai</div>
+          <div class="review-badge">✔ Verified Purchase</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">"Ordered via WhatsApp, got delivered in 4 days. The fabric is thick and doesn't go transparent. Highly recommend."</p>
+      <div class="review-author">
+        <div class="review-avatar">R</div>
+        <div>
+          <div class="review-name">Rahul K.</div>
+          <div class="review-location">Bangalore</div>
+          <div class="review-badge">✔ Verified Purchase</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="review-card">
+      <div class="review-stars">★★★★☆</div>
+      <p class="review-text">"Wore the gym tee for my workout sessions — stays fresh even after an intense session. Love the minimal design."</p>
+      <div class="review-author">
+        <div class="review-avatar">S</div>
+        <div>
+          <div class="review-name">Sneha P.</div>
+          <div class="review-location">Pune</div>
+          <div class="review-badge">✔ Verified Purchase</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">"Been wearing WackyThreads for 3 months now. Zero fading, zero shrinkage. This is my go-to brand now."</p>
+      <div class="review-author">
+        <div class="review-avatar">D</div>
+        <div>
+          <div class="review-name">Dev S.</div>
+          <div class="review-location">Chennai</div>
+          <div class="review-badge">✔ Verified Purchase</div>
+        </div>
+      </div>
     </div>
 
   </div>
@@ -123,11 +191,22 @@
 
 <!-- FOOTER -->
 <footer>
-  <p>© 2026 WackyThreads &nbsp;·&nbsp;
-    <a href="https://www.instagram.com/wackythreads.co/" target="_blank" rel="noopener">Instagram</a> &nbsp;·&nbsp;
+  <p>© 2026 WackyThreads</p>
+  <div class="footer-links">
+    <a href="https://www.instagram.com/wackythreads.co/" target="_blank" rel="noopener">Instagram</a>
     <a href="https://wa.me/919074321767" target="_blank" rel="noopener">WhatsApp</a>
-  </p>
+    <a href="policy.html">Returns Policy</a>
+    <a href="thankyou.html">Order Confirmed</a>
+  </div>
 </footer>
+
+<!-- WHATSAPP FLOAT -->
+<a class="wa-float" href="https://wa.me/919074321767" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+  </svg>
+  <span class="wa-tooltip">Chat with us</span>
+</a>
 
 <div id="toast"></div>
 <script src="script.js"></script>
